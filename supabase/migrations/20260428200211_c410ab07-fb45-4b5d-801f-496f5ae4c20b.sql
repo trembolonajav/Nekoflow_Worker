@@ -1,0 +1,1 @@
+UPDATE public.release_queue SET status='pending', status_reason='Re-enfileirado após 429 do Seek' WHERE status='error' AND status_reason LIKE '%maximum number of pending%';
